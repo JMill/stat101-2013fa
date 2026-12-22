@@ -1,2 +1,2 @@
 dexy
-docutils==0.10
+docutils==0.23.1
